@@ -80,7 +80,7 @@ describe('RegisterPage', () => {
 
     await user.type(screen.getByLabelText('Project Name *'), 'Test Project');
 
-    await user.click(screen.getByRole('button'));
+    await user.click(screen.getByRole('button', { name: 'Create Project' }));
   });
 
   test('Sign in link navigates to sign in page', async () => {
